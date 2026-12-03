@@ -1,0 +1,6 @@
+BAD_CHECKOUT_URL = "The checkout link must be an https:// address."
+BAD_FONT_KIND = "Choose OTF, TTF, WOFF2 or ZIP."
+BAD_MANIFEST = "The font manifest is invalid. Rebuild the fonts with fontlab."
+FILE_MISSING = "That file isn't built yet. Run fontlab, then import_fonts."
+FONT_NOT_FOUND = "That font doesn't exist."
+BUNDLE_MISSING = "The bundle zip isn't built yet. Run fontlab/build_fonts.py."

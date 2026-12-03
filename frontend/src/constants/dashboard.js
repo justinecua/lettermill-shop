@@ -1,0 +1,6 @@
+export const LOGIN_MISSING = 'Enter your username or email and password'
+export const PRICE_MISSING = 'Enter a price, such as $20'
+export const PRICE_TOO_LONG = 'Price must be 40 characters or fewer'
+export const BAD_CHECKOUT_URL = 'The checkout link must be an https:// address.'
+export const SALE_SAVED = 'Saved. The shop uses the new bundle price and link now.'
+export const FONT_LOAD_FAILED = 'This font file couldn’t load. Rebuild it with fontlab.'

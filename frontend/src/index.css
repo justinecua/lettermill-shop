@@ -1,0 +1,217 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme static {
+  --color-night: #0d1b16;
+  --color-pine: #163a2c;
+  --color-pine-light: #24563f;
+  --color-berry: #c8102e;
+  --color-berry-dark: #9c0d24;
+  --color-gold: #f2b84b;
+  --color-snow: #fbf7ef;
+  --color-frost: #cfe3dc;
+  --color-ink: #1d1a17;
+  --color-muted: #6b6258;
+  --color-coal: #131210;
+  --color-char: #221f1b;
+
+  --font-peppermint: 'Peppermint Preview', sans-serif;
+  --font-starcut: 'Starcut Preview', sans-serif;
+  --font-twinkle: 'Twinkle Preview', sans-serif;
+  --font-daydream: 'Daydream Preview', sans-serif;
+  --font-clarity: 'Clarity Preview', sans-serif;
+  --font-bubblegum: 'Bubblegum Preview', sans-serif;
+  --font-arcade: 'Arcade Preview', sans-serif;
+  --font-shadowline: 'Shadowline Preview', sans-serif;
+  --font-cutout: 'Cutout Preview', sans-serif;
+  --font-pillar: 'Pillar Preview', sans-serif;
+  --font-meltdown: 'Meltdown Preview', sans-serif;
+  --font-lumen: 'Lumen Preview', sans-serif;
+  --font-monolith: 'Monolith Preview', sans-serif;
+  --font-tower: 'Tower Preview', sans-serif;
+  --font-horizon: 'Horizon Preview', sans-serif;
+  --font-pebble: 'Pebble Preview', sans-serif;
+  --font-velocity: 'Velocity Preview', sans-serif;
+  --font-contour: 'Contour Preview', sans-serif;
+  --font-signet: 'Signet Preview', sans-serif;
+  --font-vector: 'Vector Preview', sans-serif;
+  --font-ledger: 'Ledger Preview', sans-serif;
+  --font-pinstripe: 'Pinstripe Preview', sans-serif;
+  --font-cloud: 'Cloud Preview', sans-serif;
+  --font-chunk: 'Chunk Preview', sans-serif;
+  --font-spire: 'Spire Preview', sans-serif;
+  --font-titan: 'Titan Preview', sans-serif;
+  --font-breeze: 'Breeze Preview', sans-serif;
+  --font-dispatch: 'Dispatch Preview', sans-serif;
+  --font-blueprint: 'Blueprint Preview', sans-serif;
+  --font-chisel: 'Chisel Preview', sans-serif;
+  --font-dotline: 'Dotline Preview', sans-serif;
+  --font-flare: 'Flare Preview', sans-serif;
+  --font-brushpen: 'Brushpen Preview', sans-serif;
+  --font-engrave: 'Engrave Preview', sans-serif;
+  --font-doodle: 'Doodle Preview', sans-serif;
+  --font-triline: 'Triline Preview', sans-serif;
+  --font-neon: 'Neon Preview', sans-serif;
+  --font-keystroke: 'Keystroke Preview', sans-serif;
+  --font-terminal: 'Terminal Preview', sans-serif;
+  --font-retrograde: 'Retrograde Preview', sans-serif;
+  --font-prism: 'Prism Preview', sans-serif;
+  --font-couture: 'Couture Preview', sans-serif;
+  --font-allure: 'Allure Preview', sans-serif;
+  --font-speedline: 'Speedline Preview', sans-serif;
+  --font-halftone: 'Halftone Preview', sans-serif;
+  --font-glitch: 'Glitch Preview', sans-serif;
+  --font-sketch: 'Sketch Preview', sans-serif;
+  --font-popout: 'Popout Preview', sans-serif;
+  --font-column: 'Column Preview', sans-serif;
+  --font-capsule: 'Capsule Preview', sans-serif;
+  --font-stamp: 'Stamp Preview', sans-serif;
+  --font-atelier: 'Atelier Preview', sans-serif;
+  --font-gala: 'Gala Preview', sans-serif;
+  --font-muse: 'Muse Preview', sans-serif;
+  --font-regal: 'Regal Preview', sans-serif;
+  --font-dash: 'Dash Preview', sans-serif;
+  --font-pulse: 'Pulse Preview', sans-serif;
+  --font-newsprint: 'Newsprint Preview', sans-serif;
+  --font-graphite: 'Graphite Preview', sans-serif;
+  --font-marquee: 'Marquee Preview', sans-serif;
+  --font-slim: 'Slim Preview', sans-serif;
+  --font-kiln: 'Kiln Preview', sans-serif;
+  --font-ration: 'Ration Preview', sans-serif;
+  --font-fresco: 'Fresco Preview', sans-serif;
+  --font-quill: 'Quill Preview', sans-serif;
+  --font-bloom: 'Bloom Preview', sans-serif;
+  --font-rocket: 'Rocket Preview', sans-serif;
+  --font-lantern: 'Lantern Preview', sans-serif;
+  --font-orbit: 'Orbit Preview', sans-serif;
+  --font-gumdrop: 'Gumdrop Preview', sans-serif;
+  --font-etch: 'Etch Preview', sans-serif;
+  --font-banner: 'Banner Preview', sans-serif;
+  --font-radar: 'Radar Preview', sans-serif;
+  --font-morse: 'Morse Preview', sans-serif;
+  --font-facet: 'Facet Preview', sans-serif;
+  --font-matrix: 'Matrix Preview', sans-serif;
+  --font-bitmap: 'Bitmap Preview', sans-serif;
+  --font-torch: 'Torch Preview', sans-serif;
+  --font-rally: 'Rally Preview', sans-serif;
+  --font-drift: 'Drift Preview', sans-serif;
+  --font-syrup: 'Syrup Preview', sans-serif;
+  --font-varsity: 'Varsity Preview', sans-serif;
+  --font-hollow: 'Hollow Preview', sans-serif;
+  --font-frame: 'Frame Preview', sans-serif;
+  --font-glow: 'Glow Preview', sans-serif;
+  --font-atlas: 'Atlas Preview', sans-serif;
+  --font-summit: 'Summit Preview', sans-serif;
+  --font-harbor: 'Harbor Preview', sans-serif;
+  --font-anchor: 'Anchor Preview', sans-serif;
+  --font-gazette: 'Gazette Preview', sans-serif;
+  --font-ticker: 'Ticker Preview', sans-serif;
+  --font-sundae: 'Sundae Preview', sans-serif;
+  --font-fizz: 'Fizz Preview', sans-serif;
+  --font-comet: 'Comet Preview', sans-serif;
+  --font-bulb: 'Bulb Preview', sans-serif;
+  --font-swirl: 'Swirl Preview', sans-serif;
+  --font-gem: 'Gem Preview', sans-serif;
+  --font-sterling: 'Sterling Preview', sans-serif;
+  --font-shutter: 'Shutter Preview', sans-serif;
+  --font-signal: 'Signal Preview', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-snow);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border: 3px solid var(--color-snow);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--color-muted) var(--color-snow);
+  }
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--color-coal);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  border-color: var(--color-coal);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--color-snow);
+}
+
+@theme {
+  --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.45s ease-out both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes header-shade {
+    to {
+      box-shadow: 0 10px 30px -18px rgb(0 0 0 / 0.35);
+    }
+  }
+}
+
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: var(--animate-rise);
+
+    @supports (animation-timeline: view()) {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 28%;
+    }
+  }
+}
+
+@utility scroll-shade {
+  @supports (animation-timeline: scroll()) {
+    animation: header-shade linear both;
+    animation-timeline: scroll();
+    animation-range: 0 140px;
+  }
+}
