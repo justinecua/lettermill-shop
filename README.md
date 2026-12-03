@@ -132,7 +132,9 @@ Every font has A–Z, Ñ, 0–9, common punctuation, ★ and ❄. Lowercase lett
 
 ## Setup
 
-You need Python 3, Node 20 or newer, and Docker.
+This is for working on your own computer. To put the site online, see [Hosting](#hosting).
+
+You need Python 3, Node 22 or newer, and Docker.
 
 ```sh
 cd fontlab
@@ -180,7 +182,77 @@ Open http://localhost:5180 for the shop and http://localhost:5180/dashboard for 
 
 ## Hosting
 
-The site must be at the root of its domain, and the host must serve `index.html` for `/dashboard`. Don't serve `backend/private/` as static files: the API reads it directly.
+The live site is https://lettermill.shop. It runs on one server with Docker, using `docker-compose.yml` in the repo root, behind the server's existing [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/). Cloudflare handles HTTPS.
+
+| Service | What it does |
+|---|---|
+| `web` | nginx with the built frontend, on `127.0.0.1:8090` (`WEB_PORT`). Serves the shop, sends `/api/` to the backend and redirects `www.` to the bare domain. Its config is in `frontend/nginx/`. |
+| `backend` | Django with gunicorn. Runs the migrations every time it starts. |
+| `db` | PostgreSQL, saved in the `pgdata` volume. |
+| `redis` | Login attempt limits, shared by the gunicorn workers. |
+| `fontlab` | Not always running. `docker compose run --rm fontlab` builds the fonts into the `private` volume, which the backend reads (read-only). |
+
+`web` listens only on the server's `127.0.0.1`, so the only way in from outside is the tunnel. nginx passes Cloudflare's `CF-Connecting-IP` to Django as `X-Real-IP`, and the login limits use it. The built font files never leave the server: they aren't in git and aren't in any image.
+
+### First deploy
+
+1. On the server:
+
+```sh
+git clone https://github.com/justinecua/lettermill-shop.git lettermill
+cd lettermill
+cp .env.example .env            # then fill in SECRET_KEY and DB_PASSWORD
+docker compose up -d --build
+docker compose run --rm fontlab
+docker compose exec backend python manage.py import_fonts
+docker compose exec backend python manage.py create_owner <username> <email>
+```
+
+For `SECRET_KEY` and `DB_PASSWORD`, use long random values such as `openssl rand -hex 32`. If port 8090 is taken on the server, set another `WEB_PORT` in `.env`.
+
+2. Add `lettermill.shop` and `www.lettermill.shop` to the tunnel, both pointing to `http://localhost:8090`. Delete any old `A` records for these two names first.
+   - **Tunnel managed in the Cloudflare dashboard:** in **Zero Trust → Networks → Tunnels**, open the tunnel and add the two public hostnames. Cloudflare adds the DNS records.
+   - **Tunnel managed with a `config.yml`:** add these rules above the final `- service: http_status:404` rule, then run `cloudflared tunnel route dns <tunnel> lettermill.shop` and the same for `www.lettermill.shop`, and restart `cloudflared`.
+
+```yaml
+  - hostname: lettermill.shop
+    service: http://localhost:8090
+  - hostname: www.lettermill.shop
+    service: http://localhost:8090
+```
+
+3. In the domain's **SSL/TLS** settings in Cloudflare, turn on **Always Use HTTPS**.
+
+### Updating
+
+```sh
+git pull
+docker compose up -d --build
+```
+
+If the fonts changed, rebuild and reload them too:
+
+```sh
+docker compose run --rm fontlab
+docker compose exec backend python manage.py import_fonts
+```
+
+Then download the new zips from the dashboard and replace them in Polar.
+
+### Backups
+
+The database holds the owner accounts, prices and checkout links. Save it with:
+
+```sh
+docker compose exec db sh -c 'pg_dump -U "$POSTGRES_USER" "$POSTGRES_DB"' > lettermill.sql
+```
+
+### Connecting Polar
+
+1. In Polar's organization settings, set the website to `https://lettermill.shop`.
+2. Follow [Selling a font](#selling-a-font). Download each zip from `https://lettermill.shop/dashboard`.
+
+The site must stay at the root of its domain. Never serve the `private` volume or `backend/private/` as static files: only the API reads them. Keep the `web` port bound to `127.0.0.1`: everything should come through Cloudflare.
 
 ## Licence
 
