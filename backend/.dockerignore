@@ -1,0 +1,8 @@
+private/
+.env
+.env.*
+docker-compose.yml
+kislapProj/env/
+**/__pycache__/
+**/*.pyc
+**/.DS_Store

@@ -1,0 +1,44 @@
+map $http_cf_connecting_ip $client_ip {
+    "" $remote_addr;
+    default $http_cf_connecting_ip;
+}
+
+server {
+    listen 80;
+    server_name www.${SITE_DOMAIN};
+    return 301 https://${SITE_DOMAIN}$request_uri;
+}
+
+server {
+    listen 80 default_server;
+    server_name ${SITE_DOMAIN};
+    root /usr/share/nginx/html;
+
+    server_tokens off;
+    client_max_body_size 1m;
+
+    gzip on;
+    gzip_types text/css application/javascript application/json image/svg+xml;
+    gzip_min_length 1024;
+
+    location /api/ {
+        include /etc/nginx/snippets/security-headers.conf;
+        proxy_pass http://backend:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $client_ip;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_read_timeout 60s;
+    }
+
+    location /assets/ {
+        include /etc/nginx/snippets/security-headers.conf;
+        add_header Cache-Control "public, max-age=31536000, immutable" always;
+        try_files $uri =404;
+    }
+
+    location / {
+        include /etc/nginx/snippets/security-headers.conf;
+        add_header Cache-Control "no-cache" always;
+        try_files $uri /index.html;
+    }
+}
