@@ -8,7 +8,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
 const SERVER_BUILD = join(ROOT, 'dist-server')
 const PREVIEWS = join(DIST, 'previews')
-const BRAND_FILES = ['logo.json', 'mark.json']
+const BRAND_FILES = ['logo.json']
 const PLACEHOLDERS = ['<title>Lettermill</title>', '<div id="root"></div>']
 
 function prerender() {
@@ -30,7 +30,6 @@ function prerender() {
     template,
     previews,
     logo: readJson(join(PREVIEWS, 'logo.json')),
-    mark: readJson(join(PREVIEWS, 'mark.json')),
     colors,
   })
   if (new Set(files.map((file) => file.file)).size !== files.length) {

@@ -1,11 +1,14 @@
-PHRASE_LINES = ["EVERY WORD", "TELLS A STORY."]
-PREVIEW_LINES = ["MALIGAYANG PASKO", "NOCHE BUENA", "SIMBANG GABI ★"]
+PHRASE_LINES = ["Every word", "tells a story."]
+PREVIEW_LINES = ["The quick brown fox", "JUMPS OVER 2026", "@brand & 50% off! ★"]
 PROOF_LINES = [
-    "ABCDEFGHIJKLMN",
-    "OPQRSTUVWXYZÑ",
-    "0123456789",
-    "HELLO, PASKO! (2026) ★ ❄",
-    "WHO'S READY? \"YES\" - 1+1 / 2;",
+    "ABCDEFGHIJKLMNÑ",
+    "OPQRSTUVWXYZ",
+    "abcdefghijklmnñ",
+    "opqrstuvwxyz",
+    "0123456789 €£$%",
+    "Hello, Pasko! (2026) ★ ❄ ¿Qué? ¡Sí!",
+    "Who's ready? \"Yes\" - 1+1 / 2; 3×4 = 12°",
+    "#tag @mail & [x] {y} <a> a|b a\\b ~^_` * • … —",
 ]
 LICENSE = """{family} font licence, from Lettermill
 
@@ -37,8 +40,9 @@ Each folder holds one font in three formats:
 To install on a Mac, double-click the .otf file and choose Install Font.
 On Windows, right-click the .otf file and choose Install.
 
-Every font has A-Z, N with tilde, 0-9, common punctuation, a star and a
-snowflake. Lowercase letters type as capitals.
+Every font has A-Z and a-z, N and n with tilde, 0-9, all the symbols on a
+keyboard, a few more (euro, pound, degree, bullet, ellipsis, em dash,
+inverted ! and ?), a star and a snowflake.
 
 The fonts:
 {fonts}

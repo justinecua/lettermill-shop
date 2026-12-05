@@ -26,6 +26,8 @@ export const HERO = {
     'meltdown',
     'velocity',
     'brushpen',
+    'inkwell',
+    'cathedral',
     'halftone',
     'chunk',
     'engrave',

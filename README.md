@@ -1,6 +1,6 @@
 # Lettermill
 
-A shop for 100 original display fonts for branding, posters and packaging. Every letter is drawn by code from one shared set of skeletons, so no outline is copied or traced from an existing typeface. Fonts are sold one at a time, or all together as a bundle, through [Polar](https://polar.sh).
+A shop for 120 original fonts for branding, posters and packaging. Every letter is drawn by code from one shared set of skeletons, so no outline is copied or traced from an existing typeface. Fonts are sold one at a time, or all together as a bundle, through [Polar](https://polar.sh).
 
 - **The shop** (`/`): browse by category, search and preview every font. Previews are pre-rendered SVG outlines, so visitors never download the real font files.
 - **The owner dashboard** (`/dashboard`): test each font with your own text and size, download its OTF, TTF, WOFF2 and buyer zip, and set its price and checkout link.
@@ -18,23 +18,23 @@ There is no public sign-up. Owner accounts are created from the command line, an
 
 ## The fonts
 
-The shop groups the fonts into eight categories: sans, rounded, serif, hand-drawn, outline, retro, textured and tech.
+The shop groups the fonts into nine categories: sans, rounded, serif, hand-drawn, calligraphy, outline, retro, textured and tech.
 
-Every font has A–Z, Ñ, 0–9, common punctuation, ★ and ❄. Lowercase letters show the capitals. All 100 fonts share one set of letter skeletons (`fontlab/constants/glyphs.py`) and draw them in different ways (`fontlab/styles/`).
+Every font has A–Z and a–z, Ñ ñ, Á É Í Ó Ú Ä Ö Ü (and their lowercase), 0–9, every symbol on a US keyboard, € £ ° • … — × ¡ ¿, ★ and ❄: 125 glyphs in all. Lowercase letters have their own skeletons with a 520-unit x-height (capitals are 700), and accents on lowercase letters sit above the x-height (`lower` in a glyph). All 120 fonts share one set of letter skeletons (`fontlab/constants/glyphs.py`) and draw them in different ways (`fontlab/styles/`).
 
 <details>
-<summary>All 100 fonts</summary>
+<summary>All 120 fonts</summary>
 
 | Font | Style |
 |---|---|
-| Peppermint | Heavy rounded capitals with candy-cane stripes cut inside every stroke. |
-| Starcut | Faceted capitals cut like a parol star, with a groove down every stroke. |
-| Twinkle | Capitals strung from light bulbs on a thin wire. |
-| Daydream | Light capitals drawn with a slanted pen: hairline crossbars and thick stems. |
+| Peppermint | Heavy rounded letters with candy-cane stripes cut inside every stroke. |
+| Starcut | Faceted letters cut like a parol star, with a groove down every stroke. |
+| Twinkle | Letters strung from light bulbs on a thin wire. |
+| Daydream | Light letters drawn with a slanted pen: hairline crossbars and thick stems. |
 | Clarity | A clean geometric sans with even strokes and flat ends. |
 | Bubblegum | Fat, bubbly letters with a thin inline cut running through every stroke. |
-| Arcade | Pixel capitals snapped to a square grid. |
-| Shadowline | Rounded capitals with a solid drop shadow set just apart from each letter. |
+| Arcade | Pixel letters snapped to a square grid. |
+| Shadowline | Rounded letters with a solid drop shadow set just apart from each letter. |
 | Cutout | A bold stencil: strokes stop short of each other and round letters keep their bridges. |
 | Pillar | A retro slab serif with flat slabs on straight ends and balls on curved ones. |
 | Meltdown | Soft, rounded letters that drip below the baseline. |
@@ -56,12 +56,12 @@ Every font has A–Z, Ñ, 0–9, common punctuation, ★ and ❄. Lowercase lett
 | Breeze | A light italic sans. |
 | Dispatch | A slanted slab serif. |
 | Blueprint | A light stencil sans. |
-| Chisel | Capitals drawn with a broad chisel marker. |
-| Dotline | Capitals traced in round dots. |
-| Flare | Hand-lettered capitals whose strokes flare at the ends. |
-| Brushpen | Brush-pen capitals that taper at each end. |
-| Engrave | Outlined capitals filled with diagonal hatching. |
-| Doodle | Hand-drawn capitals with a gentle wobble. |
+| Chisel | Letters drawn with a broad chisel marker. |
+| Dotline | Letters traced in round dots. |
+| Flare | Hand-lettered letters whose strokes flare at the ends. |
+| Brushpen | Brush-pen letters that taper at each end. |
+| Engrave | Outlined letters filled with diagonal hatching. |
+| Doodle | Hand-drawn letters with a gentle wobble. |
 | Triline | A rounded outline with a line down the middle. |
 | Neon | A thin rounded tube outline. |
 | Keystroke | A light slab monospace. |
@@ -70,44 +70,44 @@ Every font has A–Z, Ñ, 0–9, common punctuation, ★ and ❄. Lowercase lett
 | Prism | A light chamfered sans. |
 | Couture | A high-contrast fashion serif with ball terminals. |
 | Allure | The fashion serif in italic. |
-| Speedline | Bold capitals sliced into horizontal stripes. |
-| Halftone | Bold capitals filled with a print dot screen. |
-| Glitch | Bold capitals sliced and shifted like a broken screen. |
-| Sketch | Pencil-sketch capitals traced twice. |
-| Popout | Outlined capitals on a solid 3D shadow. |
+| Speedline | Bold letters sliced into horizontal stripes. |
+| Halftone | Bold letters filled with a print dot screen. |
+| Glitch | Bold letters sliced and shifted like a broken screen. |
+| Sketch | Pencil-sketch letters traced twice. |
+| Popout | Outlined letters on a solid 3D shadow. |
 | Column | An ultra-condensed black sans. |
 | Capsule | A rounded stencil. |
-| Stamp | Rounded capitals with a worn rubber-stamp texture. |
+| Stamp | Rounded letters with a worn rubber-stamp texture. |
 | Atelier | A bold high-contrast serif. |
 | Gala | A delicate light high-contrast serif. |
 | Muse | A condensed high-contrast serif. |
 | Regal | A wide high-contrast serif. |
-| Dash | Striped capitals in italic. |
+| Dash | Striped letters in italic. |
 | Pulse | A light glitch sans. |
-| Newsprint | Capitals in a fine newspaper dot screen. |
-| Graphite | Pencil capitals sketched three times. |
-| Marquee | Outlined capitals on a deep 3D shadow. |
+| Newsprint | Letters in a fine newspaper dot screen. |
+| Graphite | Pencil letters sketched three times. |
+| Marquee | Outlined letters on a deep 3D shadow. |
 | Slim | A light ultra-condensed sans. |
-| Kiln | Medium rounded capitals with a worn texture. |
+| Kiln | Medium rounded letters with a worn texture. |
 | Ration | A bold condensed rounded stencil. |
-| Fresco | Bold brush-pen capitals. |
-| Quill | Fine brush-pen capitals. |
+| Fresco | Bold brush-pen letters. |
+| Quill | Fine brush-pen letters. |
 | Bloom | Light flared hand-lettering. |
 | Rocket | A wide heavy italic sans. |
 | Lantern | A bold rounded tube outline. |
 | Orbit | A wide light rounded sans. |
 | Gumdrop | A wide extra-heavy rounded black. |
-| Etch | Light outlined capitals with fine hatching. |
+| Etch | Light outlined letters with fine hatching. |
 | Banner | A condensed triline. |
-| Radar | Capitals of large round dots. |
-| Morse | Capitals of small, tight dots. |
-| Facet | Chamfered capitals with a fine groove. |
-| Matrix | Square LED-pixel capitals. |
-| Bitmap | Heavy pixel capitals. |
-| Torch | Heavy capitals with a deep detached shadow. |
+| Radar | Letters of large round dots. |
+| Morse | Letters of small, tight dots. |
+| Facet | Chamfered letters with a fine groove. |
+| Matrix | Square LED-pixel letters. |
+| Bitmap | Heavy pixel letters. |
+| Torch | Heavy letters with a deep detached shadow. |
 | Rally | A bold italic stencil. |
-| Drift | Hand-drawn italic capitals. |
-| Syrup | Slim capitals with long drips. |
+| Drift | Hand-drawn italic letters. |
+| Syrup | Slim letters with long drips. |
 | Varsity | An italic inline sans. |
 | Hollow | A light outline sans. |
 | Frame | A wide outline sans. |
@@ -118,15 +118,35 @@ Every font has A–Z, Ñ, 0–9, common punctuation, ★ and ❄. Lowercase lett
 | Anchor | A bold condensed slab serif. |
 | Gazette | A light italic slab serif. |
 | Ticker | A medium slab monospace. |
-| Sundae | Lighter bubble capitals with an inline cut. |
-| Fizz | Italic bubble capitals. |
-| Comet | Italic capitals with a detached shadow. |
-| Bulb | Small-bulb marquee capitals. |
-| Swirl | Rounded capitals with fine candy stripes. |
-| Gem | Heavy chamfered capitals with a deep groove. |
-| Sterling | Italic engraved capitals. |
+| Sundae | Lighter bubble letters with an inline cut. |
+| Fizz | Italic bubble letters. |
+| Comet | Italic letters with a detached shadow. |
+| Bulb | Small-bulb marquee letters. |
+| Swirl | Rounded letters with fine candy stripes. |
+| Gem | Heavy chamfered letters with a deep groove. |
+| Sterling | Italic engraved letters. |
 | Shutter | A condensed striped sans. |
 | Signal | A bold italic glitch sans. |
+| Inkwell | Pointed-pen copperplate: swelling downstrokes, hairline upstrokes and a curled exit on every letter. |
+| Flourish | A tall, airy pointed-pen script with high contrast and long hairline curls. |
+| Sonnet | An upright modern calligraphy with soft, round swells and quiet curls, for invitations and stationery. |
+| Ribbon | A heavy brush script with fat downstrokes and quick, thin turns, made for labels and merch. |
+| Vellum | Italic broad-nib hand with a slanted pen, chiselled ends and a small exit flick. |
+| Scribe | An upright broad-nib book hand with a flat pen and steady, even rhythm. |
+| Parchment | A light, quick broad-nib italic, like notes from an old letter. |
+| Cathedral | Blackletter with broken, faceted curves and diamond dots, cut with a wide pen. |
+| Abbey | A lighter, narrower blackletter for labels, beer and tattoo-style lettering. |
+| Avenue | A tall condensed sans with even strokes for posters, signs and headlines. |
+| Boulevard | An italic high-contrast serif with ball ends and fine hairlines, for fashion and editorial. |
+| Granite | A black, wide slab serif that hits hard on posters and packaging. |
+| Pylon | A tall stencil sans with clean cuts through every stroke, like crate and road markings. |
+| Marble | A wide inline sans with a fine line carved down every stroke. |
+| Velvet | A soft, wide rounded sans with a friendly, cushioned weight. |
+| Circuit | Letters traced in small, tight dots like an LED sign. |
+| Mosaic | Fine pixel letters on a small grid with clean gaps between the tiles. |
+| Lattice | A bold outline filled with fine diagonal hatching, like an engraved print. |
+| Echo | A rounded sans repeated in a long, stepped shadow that trails off to one side. |
+| Ember | A heavy, worn sans with a scorched, speckled print texture. |
 
 </details>
 
@@ -185,7 +205,7 @@ In the browser, React picks up the pre-rendered HTML (`hydrateRoot`) instead of 
 |---|---|
 | `/` | The shop. |
 | `/fonts/<slug>` | One font: its description, previews, related fonts and the bundle. Shop cards link here and open the quick-view modal on a plain click. |
-| `/fonts/<category>` | Every font in one category (`sans`, `serif`, `rounded`, `hand-drawn`, `outline`, `retro`, `textured`, `tech`). |
+| `/fonts/<category>` | Every font in one category (`sans`, `serif`, `rounded`, `hand-drawn`, `calligraphy`, `outline`, `retro`, `textured`, `tech`). |
 | `/licence`, `/privacy`, `/terms` | Legal pages. |
 | `/dashboard` | The owner dashboard. Marked `noindex` and blocked in `robots.txt`. |
 

@@ -1,6 +1,7 @@
 import { PREVIEW_COLOR } from '../constants/fonts'
 import { FONT_PAGE } from '../constants/shop'
 import { usePreview } from '../hooks/usePreview'
+import MillLoader from './MillLoader'
 import PreviewText from './PreviewText'
 
 export default function FontSpecimen({ slug }) {
@@ -9,7 +10,7 @@ export default function FontSpecimen({ slug }) {
   if (!preview) {
     return (
       <div className="grid min-h-96 place-items-center rounded-3xl bg-ink/5 dark:bg-snow/5">
-        <p className="text-sm text-muted dark:text-snow/60">{FONT_PAGE.loading}</p>
+        <MillLoader label={FONT_PAGE.loading} className={PREVIEW_COLOR} />
       </div>
     )
   }

@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import App from './App'
 import catalog from './constants/catalog'
+import mark from './constants/mark.json'
 import { HERO } from './constants/shop'
 import { SHARE_IMAGE, ROBOTS_TXT } from './constants/seo'
 import { buildFontImage } from './utils/buildFontImage'
@@ -14,7 +15,7 @@ import { renderHead } from './utils/renderHead'
 
 const HOME_IMAGE_WORDS = 6
 
-export function renderSite({ template, previews, logo, mark, colors }) {
+export function renderSite({ template, previews, logo, colors }) {
   const { fonts } = catalog
   const routes = listRoutes(fonts)
   const pages = routes.map((route) => {

@@ -116,6 +116,26 @@
   --font-sterling: 'Sterling Preview', sans-serif;
   --font-shutter: 'Shutter Preview', sans-serif;
   --font-signal: 'Signal Preview', sans-serif;
+  --font-inkwell: 'Inkwell Preview', sans-serif;
+  --font-flourish: 'Flourish Preview', sans-serif;
+  --font-sonnet: 'Sonnet Preview', sans-serif;
+  --font-ribbon: 'Ribbon Preview', sans-serif;
+  --font-vellum: 'Vellum Preview', sans-serif;
+  --font-scribe: 'Scribe Preview', sans-serif;
+  --font-parchment: 'Parchment Preview', sans-serif;
+  --font-cathedral: 'Cathedral Preview', sans-serif;
+  --font-abbey: 'Abbey Preview', sans-serif;
+  --font-avenue: 'Avenue Preview', sans-serif;
+  --font-boulevard: 'Boulevard Preview', sans-serif;
+  --font-granite: 'Granite Preview', sans-serif;
+  --font-pylon: 'Pylon Preview', sans-serif;
+  --font-marble: 'Marble Preview', sans-serif;
+  --font-velvet: 'Velvet Preview', sans-serif;
+  --font-circuit: 'Circuit Preview', sans-serif;
+  --font-mosaic: 'Mosaic Preview', sans-serif;
+  --font-lattice: 'Lattice Preview', sans-serif;
+  --font-echo: 'Echo Preview', sans-serif;
+  --font-ember: 'Ember Preview', sans-serif;
 }
 
 html {
@@ -166,6 +186,10 @@ html:has(dialog[open]) {
 @theme {
   --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --animate-fade-in: fade-in 0.45s ease-out both;
+  --animate-mill: mill 16s linear infinite;
+  --animate-mill-fast: mill 2.4s linear infinite;
+  --animate-loader-out: loader-out 0.3s ease-in 5s forwards;
+  --animate-grind: grind 1.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
 
   @keyframes rise {
     from {
@@ -186,6 +210,28 @@ html:has(dialog[open]) {
     to {
       opacity: 1;
       transform: none;
+    }
+  }
+
+  @keyframes mill {
+    to {
+      transform: rotate(-360deg);
+    }
+  }
+
+  @keyframes loader-out {
+    to {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+
+  @keyframes grind {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(300%);
     }
   }
 

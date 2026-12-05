@@ -32,3 +32,4 @@ CLAUDE.md
 .DS_Store
 Thumbs.db
 *.log
+resources/

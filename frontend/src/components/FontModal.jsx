@@ -5,6 +5,7 @@ import { MODAL } from '../constants/shop'
 import { useModalDialog } from '../hooks/useModalDialog'
 import { usePreview } from '../hooks/usePreview'
 import BuyButton from './BuyButton'
+import MillLoader from './MillLoader'
 import PreviewText from './PreviewText'
 
 export default function FontModal({ font, bundle, onClose }) {
@@ -41,7 +42,7 @@ export default function FontModal({ font, bundle, onClose }) {
         {preview ? (
           <PreviewText line={preview.phrase} className="w-full" />
         ) : (
-          <p className="text-sm text-muted dark:text-snow/60">{MODAL.loading}</p>
+          <MillLoader label={MODAL.loading} />
         )}
       </div>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-ink/10 px-6 py-3 text-sm sm:px-8 dark:border-snow/10">

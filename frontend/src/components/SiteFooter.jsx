@@ -10,7 +10,7 @@ export default function SiteFooter({ fonts }) {
   return (
     <footer className="bg-ink text-snow dark:border-t dark:border-snow/10 dark:bg-coal">
       <div className="mx-auto max-w-7xl px-5 pt-16 pb-8 sm:px-8">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1.5fr_1fr]">
           <div className="sm:col-span-2 lg:col-span-1">
             <BrandLockup markClassName="size-10" textClassName="text-3xl" />
             <p className="mt-5 max-w-sm text-base leading-relaxed text-snow/80">{FOOTER_TEXT}</p>
@@ -39,14 +39,14 @@ export default function SiteFooter({ fonts }) {
             <h2 id="footer-styles-title" className="text-sm text-snow/50">
               {STYLES_TITLE}
             </h2>
-            <ul className="mt-3 grid grid-cols-2 gap-x-4 lg:grid-cols-1">
+            <ul className="mt-3 grid grid-cols-2 gap-x-6">
               {FONT_CATEGORIES.filter((category) => category.key !== ALL_CATEGORIES).map((category) => (
                 <li key={category.key}>
                   <a
                     href={`${FONTS_PATH}/${category.key}`}
                     className="inline-flex min-h-11 items-center text-sm font-semibold hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                   >
-                    {category.title}
+                    {category.label}
                   </a>
                 </li>
               ))}

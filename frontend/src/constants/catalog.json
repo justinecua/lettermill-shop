@@ -5,700 +5,840 @@
       "family": "Peppermint",
       "description": "Heavy, rounded letters with candy-cane stripes cut inside every stroke.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "starcut",
       "family": "Starcut",
-      "description": "Faceted capitals cut like a parol star, with a sharp groove down every stroke.",
+      "description": "Faceted letters cut like a parol star, with a sharp groove down every stroke.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "twinkle",
       "family": "Twinkle",
       "description": "Letters strung from Christmas light bulbs on a thin wire, each bulb with its own shine.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "daydream",
       "family": "Daydream",
-      "description": "Light, airy capitals drawn with a slanted pen: hairline crossbars and soft, thick stems.",
+      "description": "Light, airy letters drawn with a slanted pen: hairline crossbars and soft, thick stems.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "clarity",
       "family": "Clarity",
       "description": "A clean geometric sans with even strokes and flat ends, easy to read at any size.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "bubblegum",
       "family": "Bubblegum",
       "description": "Fat, bubbly Y2K letters with a thin inline cut running through every stroke.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "arcade",
       "family": "Arcade",
-      "description": "Pixel capitals snapped to a square grid, like an old arcade screen.",
+      "description": "Pixel letters snapped to a square grid, like an old arcade screen.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "shadowline",
       "family": "Shadowline",
-      "description": "Rounded seventies capitals with a solid drop shadow set just apart from each letter.",
+      "description": "Rounded seventies letters with a solid drop shadow set just apart from each letter.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "cutout",
       "family": "Cutout",
       "description": "A bold stencil: every stroke stops just short of the next, and round letters keep their bridges.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "pillar",
       "family": "Pillar",
       "description": "A sturdy retro slab serif with flat slabs on straight ends and round balls on curved ones.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "meltdown",
       "family": "Meltdown",
       "description": "Soft, rounded letters that melt below the baseline in slow, glossy drips.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "lumen",
       "family": "Lumen",
       "description": "A hairline geometric sans: quiet, airy and precise for refined brands.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "monolith",
       "family": "Monolith",
       "description": "A black geometric sans with heavy, even strokes for loud, confident logos.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "tower",
       "family": "Tower",
       "description": "A tall, bold condensed sans that packs big headlines into tight spaces.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "horizon",
       "family": "Horizon",
       "description": "A wide, light extended sans with a calm, premium stretch.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "pebble",
       "family": "Pebble",
       "description": "A friendly rounded sans with soft ends and corners for warm, approachable brands.",
       "category": "rounded",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "velocity",
       "family": "Velocity",
       "description": "A bold italic sans that leans forward, built for sport, speed and motion.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "contour",
       "family": "Contour",
       "description": "A clean outline sans: crisp hollow letters that pair with any solid weight.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "signet",
       "family": "Signet",
       "description": "A high-contrast pen display with sharp hairlines, for fashion and luxury marks.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "vector",
       "family": "Vector",
       "description": "A chamfered tech sans with cut corners, for apps, gaming and hardware brands.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "ledger",
       "family": "Ledger",
       "description": "A light, steady slab serif with a typewriter honesty for editorial brands.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "pinstripe",
       "family": "Pinstripe",
       "description": "A bold geometric sans with a fine line drawn down the middle of every stroke.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "cloud",
       "family": "Cloud",
       "description": "A thin rounded sans with soft ends: light, gentle and easy on the eye.",
       "category": "rounded",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "chunk",
       "family": "Chunk",
       "description": "A heavy rounded black with plump, friendly shapes for playful brands.",
       "category": "rounded",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "spire",
       "family": "Spire",
       "description": "A light, tall condensed sans for elegant headlines and tight layouts.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "titan",
       "family": "Titan",
       "description": "A wide black extended sans that fills the frame with bold, heavy presence.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "breeze",
       "family": "Breeze",
       "description": "A light italic sans with an easy forward lean.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "dispatch",
       "family": "Dispatch",
       "description": "A slanted slab serif with a news-desk, typewriter energy.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "blueprint",
       "family": "Blueprint",
       "description": "A light stencil sans with drafting-table precision.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "chisel",
       "family": "Chisel",
-      "description": "Capitals drawn with a broad chisel marker, thick and thin at a steady angle.",
+      "description": "Letters drawn with a broad chisel marker, thick and thin at a steady angle.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "dotline",
       "family": "Dotline",
-      "description": "Capitals traced in neat round dots, like stitching or a route on a map.",
+      "description": "Letters traced in neat round dots, like stitching or a route on a map.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "flare",
       "family": "Flare",
-      "description": "Hand-lettered capitals whose strokes flare at the ends, like a sign painter's brush.",
+      "description": "Hand-lettered letters whose strokes flare at the ends, like a sign painter's brush.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "brushpen",
       "family": "Brushpen",
-      "description": "Capitals drawn with a soft brush pen: full in the middle, tapering at each end.",
+      "description": "Letters drawn with a soft brush pen: full in the middle, tapering at each end.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "engrave",
       "family": "Engrave",
-      "description": "Outlined capitals filled with fine diagonal hatching, like a vintage banknote.",
+      "description": "Outlined letters filled with fine diagonal hatching, like a vintage banknote.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "doodle",
       "family": "Doodle",
-      "description": "Friendly hand-drawn capitals with a gentle wobble in every line.",
+      "description": "Friendly hand-drawn letters with a gentle wobble in every line.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "triline",
       "family": "Triline",
-      "description": "Retro rounded capitals drawn as an outline with a racing line down the middle.",
+      "description": "Retro rounded letters drawn as an outline with a racing line down the middle.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "neon",
       "family": "Neon",
       "description": "A thin rounded tube outline that glows on dark backgrounds.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "keystroke",
       "family": "Keystroke",
       "description": "A light slab monospace where every character takes the same width, like a typewriter.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "terminal",
       "family": "Terminal",
       "description": "A bold slab monospace for code, tech and product labels.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "retrograde",
       "family": "Retrograde",
       "description": "A bold sans that leans backward for a cheeky, off-beat look.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "prism",
       "family": "Prism",
       "description": "A light chamfered sans with clean cut corners.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "couture",
       "family": "Couture",
       "description": "A high-contrast fashion serif: heavy stems, hairline bars, ball terminals and fine serifs.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "allure",
       "family": "Allure",
       "description": "The fashion serif in italic: high contrast with a graceful forward lean.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "speedline",
       "family": "Speedline",
-      "description": "Bold capitals sliced into horizontal stripes for a retro, high-speed look.",
+      "description": "Bold letters sliced into horizontal stripes for a retro, high-speed look.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "halftone",
       "family": "Halftone",
-      "description": "Bold capitals filled with a print dot screen that grows toward the baseline.",
+      "description": "Bold letters filled with a print dot screen that grows toward the baseline.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "glitch",
       "family": "Glitch",
-      "description": "Bold capitals sliced and shifted sideways like a broken digital screen.",
+      "description": "Bold letters sliced and shifted sideways like a broken digital screen.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "sketch",
       "family": "Sketch",
-      "description": "Pencil-sketch capitals traced twice with loose, overlapping lines.",
+      "description": "Pencil-sketch letters traced twice with loose, overlapping lines.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "popout",
       "family": "Popout",
-      "description": "Outlined capitals that pop off the page on a solid three-dimensional shadow.",
+      "description": "Outlined letters that pop off the page on a solid three-dimensional shadow.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "column",
       "family": "Column",
       "description": "An ultra-condensed black sans for tall, punchy headlines.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "capsule",
       "family": "Capsule",
       "description": "A rounded stencil with soft ends and clean bridges.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "stamp",
       "family": "Stamp",
-      "description": "Bold rounded capitals with a worn, inked rubber-stamp texture.",
+      "description": "Bold rounded letters with a worn, inked rubber-stamp texture.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "atelier",
       "family": "Atelier",
       "description": "A bold high-contrast serif with heavy stems and razor hairlines.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "gala",
       "family": "Gala",
       "description": "A delicate light serif with thin stems and whisper-fine hairlines.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "muse",
       "family": "Muse",
       "description": "A tall, condensed high-contrast serif for elegant headlines.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "regal",
       "family": "Regal",
       "description": "A wide, stately high-contrast serif with generous curves.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "dash",
       "family": "Dash",
-      "description": "Striped capitals that lean forward, built for speed and sport.",
+      "description": "Striped letters that lean forward, built for speed and sport.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "pulse",
       "family": "Pulse",
       "description": "A lighter glitch sans with thin slices shifted out of line.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "newsprint",
       "family": "Newsprint",
-      "description": "Capitals printed in a fine dot screen, like an old newspaper headline.",
+      "description": "Letters printed in a fine dot screen, like an old newspaper headline.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "graphite",
       "family": "Graphite",
-      "description": "Loose pencil capitals sketched three times over.",
+      "description": "Loose pencil letters sketched three times over.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "marquee",
       "family": "Marquee",
-      "description": "Bold outlined capitals on a deep 3D shadow, like a theatre sign.",
+      "description": "Bold outlined letters on a deep 3D shadow, like a theatre sign.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "slim",
       "family": "Slim",
       "description": "A light ultra-condensed sans for tall, quiet headlines.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "kiln",
       "family": "Kiln",
-      "description": "Medium rounded capitals with a worn, inked texture.",
+      "description": "Medium rounded letters with a worn, inked texture.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "ration",
       "family": "Ration",
       "description": "A bold condensed rounded stencil, like a crate label.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "fresco",
       "family": "Fresco",
-      "description": "Bold brush-pen capitals with heavy bellies and tapered ends.",
+      "description": "Bold brush-pen letters with heavy bellies and tapered ends.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "quill",
       "family": "Quill",
-      "description": "Fine brush-pen capitals with soft, tapering strokes.",
+      "description": "Fine brush-pen letters with soft, tapering strokes.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "bloom",
       "family": "Bloom",
-      "description": "Light hand-lettered capitals with gently flared ends.",
+      "description": "Light hand-lettered letters with gently flared ends.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "rocket",
       "family": "Rocket",
       "description": "A wide, heavy italic sans that blasts forward.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "lantern",
       "family": "Lantern",
       "description": "A bold rounded tube outline that glows on dark backgrounds.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "orbit",
       "family": "Orbit",
       "description": "A wide, light rounded sans with a calm, futuristic stretch.",
       "category": "rounded",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "gumdrop",
       "family": "Gumdrop",
       "description": "A wide, extra-heavy rounded black that feels soft and chewy.",
       "category": "rounded",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "etch",
       "family": "Etch",
-      "description": "Light outlined capitals filled with fine diagonal hatching.",
+      "description": "Light outlined letters filled with fine diagonal hatching.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "banner",
       "family": "Banner",
-      "description": "Condensed retro capitals drawn as an outline with a racing line down the middle.",
+      "description": "Condensed retro letters drawn as an outline with a racing line down the middle.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "radar",
       "family": "Radar",
-      "description": "Bold capitals built from large round dots, like a stadium scoreboard.",
+      "description": "Bold letters built from large round dots, like a stadium scoreboard.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "morse",
       "family": "Morse",
-      "description": "Fine capitals traced in small, tightly spaced dots.",
+      "description": "Fine letters traced in small, tightly spaced dots.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "facet",
       "family": "Facet",
-      "description": "Cut-gem capitals with chamfered corners and a fine groove down every stroke.",
+      "description": "Cut-gem letters with chamfered corners and a fine groove down every stroke.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "matrix",
       "family": "Matrix",
-      "description": "LED-board capitals made of separate square pixels.",
+      "description": "LED-board letters made of separate square pixels.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "bitmap",
       "family": "Bitmap",
-      "description": "Heavy pixel capitals with a chunky three-pixel stroke.",
+      "description": "Heavy pixel letters with a chunky three-pixel stroke.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "torch",
       "family": "Torch",
-      "description": "Heavy rounded capitals with a deep drop shadow set just apart.",
+      "description": "Heavy rounded letters with a deep drop shadow set just apart.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "rally",
       "family": "Rally",
       "description": "A bold italic stencil that leans into motion.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "drift",
       "family": "Drift",
-      "description": "Hand-drawn wobbly capitals with a relaxed forward lean.",
+      "description": "Hand-drawn wobbly letters with a relaxed forward lean.",
       "category": "hand-drawn",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "syrup",
       "family": "Syrup",
-      "description": "Slimmer rounded capitals with long, slow drips.",
+      "description": "Slimmer rounded letters with long, slow drips.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "varsity",
       "family": "Varsity",
       "description": "An italic inline sans with a fine line through every stroke, made for team wear.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "hollow",
       "family": "Hollow",
       "description": "A light outline sans with fine, crisp edges.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "frame",
       "family": "Frame",
       "description": "A wide outline sans with a calm, architectural stretch.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "glow",
       "family": "Glow",
       "description": "A rounded tube outline with a forward lean, like a neon script sign.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "atlas",
       "family": "Atlas",
       "description": "A sturdy medium extended sans for confident, wide logotypes.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "summit",
       "family": "Summit",
       "description": "A heavy condensed sans that stands tall and loud.",
       "category": "sans",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "harbor",
       "family": "Harbor",
       "description": "A medium slab serif with steady, balanced slabs.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "anchor",
       "family": "Anchor",
       "description": "A bold condensed slab serif with a nautical, workwear feel.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "gazette",
       "family": "Gazette",
       "description": "A light italic slab serif with an editorial, typewritten feel.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "ticker",
       "family": "Ticker",
       "description": "A medium slab monospace for prices, labels and receipts.",
       "category": "serif",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "sundae",
       "family": "Sundae",
-      "description": "Lighter bubbly capitals with a thin inline cut through every stroke.",
+      "description": "Lighter bubbly letters with a thin inline cut through every stroke.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "fizz",
       "family": "Fizz",
-      "description": "Bubbly inline capitals that lean forward with energy.",
+      "description": "Bubbly inline letters that lean forward with energy.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "comet",
       "family": "Comet",
-      "description": "Rounded italic capitals trailing a detached drop shadow.",
+      "description": "Rounded italic letters trailing a detached drop shadow.",
       "category": "retro",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "bulb",
       "family": "Bulb",
-      "description": "Marquee capitals made of small light bulbs on a fine wire.",
+      "description": "Marquee letters made of small light bulbs on a fine wire.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "swirl",
       "family": "Swirl",
-      "description": "Rounded capitals with fine diagonal candy stripes inside each stroke.",
+      "description": "Rounded letters with fine diagonal candy stripes inside each stroke.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "gem",
       "family": "Gem",
-      "description": "Heavy cut-gem capitals with a deep groove down every stroke.",
+      "description": "Heavy cut-gem letters with a deep groove down every stroke.",
       "category": "tech",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "sterling",
       "family": "Sterling",
-      "description": "Italic engraved capitals filled with fine hatching, like a share certificate.",
+      "description": "Italic engraved letters filled with fine hatching, like a share certificate.",
       "category": "outline",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "shutter",
       "family": "Shutter",
       "description": "A condensed striped sans, like light through window blinds.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
     },
     {
       "slug": "signal",
       "family": "Signal",
       "description": "A bold italic glitch sans with slices knocked out of line.",
       "category": "textured",
-      "character_count": 87
+      "character_count": 134
+    },
+    {
+      "slug": "inkwell",
+      "family": "Inkwell",
+      "description": "Pointed-pen copperplate: swelling downstrokes, hairline upstrokes and a curled exit on every letter.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "flourish",
+      "family": "Flourish",
+      "description": "A tall, airy pointed-pen script with high contrast and long hairline curls.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "sonnet",
+      "family": "Sonnet",
+      "description": "An upright modern calligraphy with soft, round swells and quiet curls, for invitations and stationery.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "ribbon",
+      "family": "Ribbon",
+      "description": "A heavy brush script with fat downstrokes and quick, thin turns, made for labels and merch.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "vellum",
+      "family": "Vellum",
+      "description": "Italic broad-nib hand with a slanted pen, chiselled ends and a small exit flick.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "scribe",
+      "family": "Scribe",
+      "description": "An upright broad-nib book hand with a flat pen and steady, even rhythm.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "parchment",
+      "family": "Parchment",
+      "description": "A light, quick broad-nib italic, like notes from an old letter.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "cathedral",
+      "family": "Cathedral",
+      "description": "Blackletter with broken, faceted curves and diamond dots, cut with a wide pen.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "abbey",
+      "family": "Abbey",
+      "description": "A lighter, narrower blackletter for labels, beer and tattoo-style lettering.",
+      "category": "calligraphy",
+      "character_count": 134
+    },
+    {
+      "slug": "avenue",
+      "family": "Avenue",
+      "description": "A tall condensed sans with even strokes for posters, signs and headlines.",
+      "category": "sans",
+      "character_count": 134
+    },
+    {
+      "slug": "boulevard",
+      "family": "Boulevard",
+      "description": "An italic high-contrast serif with ball ends and fine hairlines, for fashion and editorial.",
+      "category": "serif",
+      "character_count": 134
+    },
+    {
+      "slug": "granite",
+      "family": "Granite",
+      "description": "A black, wide slab serif that hits hard on posters and packaging.",
+      "category": "serif",
+      "character_count": 134
+    },
+    {
+      "slug": "pylon",
+      "family": "Pylon",
+      "description": "A tall stencil sans with clean cuts through every stroke, like crate and road markings.",
+      "category": "tech",
+      "character_count": 134
+    },
+    {
+      "slug": "marble",
+      "family": "Marble",
+      "description": "A wide inline sans with a fine line carved down every stroke.",
+      "category": "outline",
+      "character_count": 134
+    },
+    {
+      "slug": "velvet",
+      "family": "Velvet",
+      "description": "A soft, wide rounded sans with a friendly, cushioned weight.",
+      "category": "rounded",
+      "character_count": 134
+    },
+    {
+      "slug": "circuit",
+      "family": "Circuit",
+      "description": "Letters traced in small, tight dots like an LED sign.",
+      "category": "tech",
+      "character_count": 134
+    },
+    {
+      "slug": "mosaic",
+      "family": "Mosaic",
+      "description": "Fine pixel letters on a small grid with clean gaps between the tiles.",
+      "category": "tech",
+      "character_count": 134
+    },
+    {
+      "slug": "lattice",
+      "family": "Lattice",
+      "description": "A bold outline filled with fine diagonal hatching, like an engraved print.",
+      "category": "outline",
+      "character_count": 134
+    },
+    {
+      "slug": "echo",
+      "family": "Echo",
+      "description": "A rounded sans repeated in a long, stepped shadow that trails off to one side.",
+      "category": "retro",
+      "character_count": 134
+    },
+    {
+      "slug": "ember",
+      "family": "Ember",
+      "description": "A heavy, worn sans with a scorched, speckled print texture.",
+      "category": "textured",
+      "character_count": 134
     }
   ]
 }

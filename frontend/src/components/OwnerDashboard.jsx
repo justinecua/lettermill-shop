@@ -4,6 +4,7 @@ import { useFontFaces } from '../hooks/useFontFaces'
 import { useTester } from '../hooks/useTester'
 import BundlePanel from './BundlePanel'
 import FontPanel from './FontPanel'
+import MillLoader from './MillLoader'
 import TesterBar from './TesterBar'
 
 export default function OwnerDashboard({ onSessionEnded }) {
@@ -14,7 +15,7 @@ export default function OwnerDashboard({ onSessionEnded }) {
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-10">
-      {loading && <p className="text-muted">Loading fonts…</p>}
+      {loading && <MillLoader label="Loading fonts…" className="py-24 text-ink" />}
       {(error || download.error) && (
         <p role="alert" className="font-semibold text-berry">
           {error || download.error}
