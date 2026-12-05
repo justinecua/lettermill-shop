@@ -237,7 +237,7 @@ The live site is https://lettermill.shop. It runs on one server with Docker, usi
 | `backend` | Django with gunicorn. Runs the migrations every time it starts. |
 | `db` | PostgreSQL, saved in the `pgdata` volume. |
 | `redis` | Login attempt limits, shared by the gunicorn workers. |
-| `fontlab` | Not always running. `docker compose run --rm fontlab` builds the fonts into the `private` volume, which the backend reads (read-only). |
+| `fontlab` | Not always running. `docker compose run --rm --build fontlab` builds the fonts into the `private` volume, which the backend reads (read-only). `--build` matters: the image holds a copy of the code, and `docker compose build` skips it because it is in the `tools` profile. |
 
 `web` listens only on the server's `127.0.0.1`, so the only way in from outside is the tunnel. nginx passes Cloudflare's `CF-Connecting-IP` to Django as `X-Real-IP`, and the login limits use it. The built font files never leave the server: they aren't in git and aren't in any image.
 
@@ -250,7 +250,7 @@ git clone https://github.com/justinecua/lettermill-shop.git lettermill
 cd lettermill
 cp .env.example .env            # then fill in SECRET_KEY and DB_PASSWORD
 docker compose up -d --build
-docker compose run --rm fontlab
+docker compose run --rm --build fontlab
 docker compose exec backend python manage.py import_fonts
 docker compose exec backend python manage.py create_owner <username> <email>
 ```
@@ -280,7 +280,7 @@ docker compose up -d --build
 If the fonts changed, rebuild and reload them too:
 
 ```sh
-docker compose run --rm fontlab
+docker compose run --rm --build fontlab
 docker compose exec backend python manage.py import_fonts
 ```
 
