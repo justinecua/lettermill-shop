@@ -4,6 +4,7 @@ import FontPage from './components/FontPage'
 import LandingPage from './components/LandingPage'
 import LegalPage from './components/LegalPage'
 import NotFoundPage from './components/NotFoundPage'
+import PageLoader from './components/PageLoader'
 import { useRoute } from './hooks/useRoute'
 
 export default function App({ path }) {
@@ -17,6 +18,7 @@ export default function App({ path }) {
       {page.name === 'font' && <FontPage key={page.key} slug={page.key} />}
       {page.name === 'category' && <CategoryPage key={page.key} category={page.key} />}
       {page.name === 'not-found' && <NotFoundPage />}
+      {page.name !== 'dashboard' && <PageLoader />}
     </div>
   )
 }

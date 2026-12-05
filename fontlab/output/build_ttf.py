@@ -16,7 +16,7 @@ def build_ttf(font, shapes, folder):
         path.draw(Cu2QuPen(pen, max_err=CURVE_ERROR, reverse_direction=True))
         glyphs[name] = pen.glyph()
     builder.setupGlyf(glyphs)
-    finish_builder(builder, font, metrics)
+    finish_builder(builder, font, metrics, shapes)
     target = folder / f"{postscript_name(font)}.ttf"
     builder.save(target)
     return target

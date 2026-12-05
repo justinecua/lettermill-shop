@@ -28,7 +28,14 @@ export const FONT_CATEGORIES = [
     label: 'Hand-drawn',
     title: 'Hand-drawn fonts',
     description:
-      'Pen, brush and hand-lettered capitals with tapered, flared and wobbly strokes for handmade, personal and crafty designs.',
+      'Pen, brush and hand-lettered fonts with tapered, flared and wobbly strokes for handmade, personal and crafty designs.',
+  },
+  {
+    key: 'calligraphy',
+    label: 'Calligraphy',
+    title: 'Calligraphy fonts',
+    description:
+      'Pointed-pen scripts, broad-nib italics and blackletter with real thick-and-thin strokes, for invitations, labels, menus and elegant branding.',
   },
   {
     key: 'outline',
@@ -42,7 +49,7 @@ export const FONT_CATEGORIES = [
     label: 'Retro',
     title: 'Retro fonts',
     description:
-      'Drop shadows, bubbly letters and dripping capitals for posters, merch, menus and nostalgic branding.',
+      'Drop shadows, bubbly letters and dripping type for posters, merch, menus and nostalgic branding.',
   },
   {
     key: 'textured',

@@ -23,4 +23,7 @@ STYLE_CATEGORIES = {
     "stencil": "tech",
     "dotted": "tech",
     "ilaw": "tech",
+    "script": "calligraphy",
+    "chancery": "calligraphy",
+    "blackletter": "calligraphy",
 }

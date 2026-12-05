@@ -1,6 +1,8 @@
 from .render_aesthetic import render_aesthetic
+from .render_blackletter import render_blackletter
 from .render_bubble import render_bubble
 from .render_candy import render_candy
+from .render_chancery import render_chancery
 from .render_didone import render_didone
 from .render_distressed import render_distressed
 from .render_dotted import render_dotted
@@ -14,6 +16,7 @@ from .render_ilaw import render_ilaw
 from .render_parol import render_parol
 from .render_pixel import render_pixel
 from .render_rounded import render_rounded
+from .render_script import render_script
 from .render_sans import render_sans
 from .render_shadow import render_shadow
 from .render_slab import render_slab
@@ -48,6 +51,9 @@ RENDERERS = {
     "halftone": render_halftone,
     "glitch": render_glitch,
     "distressed": render_distressed,
+    "script": render_script,
+    "chancery": render_chancery,
+    "blackletter": render_blackletter,
 }
 
 
