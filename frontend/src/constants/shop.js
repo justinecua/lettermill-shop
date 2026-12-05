@@ -64,4 +64,32 @@ export const MODAL = {
   loading: 'Loading preview…',
   characters: 'characters',
   formats: 'OTF, TTF and WOFF2',
+  page: 'Font page',
 }
+
+export const FONT_PAGE = {
+  home: 'Fonts',
+  suffix: 'font',
+  characters: 'characters',
+  formats: 'OTF, TTF and WOFF2',
+  loading: 'Loading preview…',
+  bundleStart: 'is one of',
+  bundleEnd: 'fonts in the Lettermill bundle. Buy once and get every one, with a licence for personal and commercial work.',
+  licence: 'Read the licence',
+  related: 'More',
+  relatedSuffix: 'fonts',
+}
+
+export const CATEGORY_PAGE = {
+  home: 'Fonts',
+  styles: 'Browse by style',
+}
+
+export const NOT_FOUND = {
+  title: 'Page not found',
+  text: 'That page doesn’t exist. It may have moved, or the link may be mistyped.',
+  home: 'Go to the shop',
+  browse: 'Browse all fonts',
+}
+
+export const STYLES_TITLE = 'Styles'

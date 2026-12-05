@@ -166,9 +166,36 @@ Open http://localhost:5180 for the shop and http://localhost:5180/dashboard for 
 - `backend/private/fonts/<slug>/`: the OTF, TTF and WOFF2 files and `<Family>.zip` (all three plus the licence), with `manifest.json` beside the folders. Only signed-in owners can get them, through the API. The zip is the file buyers get.
 - `backend/private/bundle/Lettermill-Font-Bundle.zip`: every font in one zip (a folder per font with its OTF, TTF and WOFF2, plus one `README.txt` and one `LICENSE.txt` for the whole bundle). `build_fonts.py` rewrites it on every build. This is the file to attach to the $20 bundle product in Polar.
 - `frontend/public/previews/<slug>.json`: SVG outlines of a few sample words. The shop draws these, so the real font files are never public.
+- `frontend/src/constants/catalog.json`: each font's slug, family, description, category and character count, the same fields the public API returns. The frontend build uses it to pre-render pages. Commit it with the previews.
 - `fontlab/proofs/<slug>.svg`: a test sheet of every character.
 
 `manage.py import_fonts` loads `manifest.json` into the database and removes fonts that are no longer in it. Run it again after rebuilding the fonts.
+
+`npm run build` in `frontend/` then builds the site in three steps:
+
+1. `vite build`: the app, into `dist/`.
+2. `vite build --ssr src/entry-server.jsx`: a server copy of the app, into `dist-server/`.
+3. `node scripts/prerender.js`: renders every page to real HTML with its own title, description, canonical link, Open Graph tags and structured data, and writes it into `dist/`. It also writes `sitemap.xml`, `robots.txt` and a 1200×630 share image for each font and for the home page (`dist/og/`), then deletes `dist-server/`.
+
+In the browser, React picks up the pre-rendered HTML (`hydrateRoot`) instead of drawing the page again. The dashboard is not pre-rendered.
+
+## Pages and SEO
+
+| Path | Page |
+|---|---|
+| `/` | The shop. |
+| `/fonts/<slug>` | One font: its description, previews, related fonts and the bundle. Shop cards link here and open the quick-view modal on a plain click. |
+| `/fonts/<category>` | Every font in one category (`sans`, `serif`, `rounded`, `hand-drawn`, `outline`, `retro`, `textured`, `tech`). |
+| `/licence`, `/privacy`, `/terms` | Legal pages. |
+| `/dashboard` | The owner dashboard. Marked `noindex` and blocked in `robots.txt`. |
+
+Any other path gets the pre-rendered `404.html` with a real 404 status, and paths ending in `/` redirect to the same path without it.
+
+Font slugs and category keys share `/fonts/`, so a font can never be named like a category. The build stops if two pages would share a path.
+
+The price in the structured data and descriptions comes from `BUNDLE_OFFER` in `frontend/src/constants/seo.js`, because the pre-rendered pages can't read the database. If you change the bundle price on the dashboard, change it there too and redeploy.
+
+After a deploy, check a page's link preview with the [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) and its structured data with Google's [Rich Results Test](https://search.google.com/test/rich-results). Add the site to [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters), and submit `https://lettermill.shop/sitemap.xml` in both.
 
 ## Selling a font
 

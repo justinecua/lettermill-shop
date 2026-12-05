@@ -4,7 +4,11 @@ const REDUCED_MOTION = '(prefers-reduced-motion: reduce)'
 
 export function useRotation(count, delay) {
   const [index, setIndex] = useState(0)
-  const [paused, setPaused] = useState(() => window.matchMedia(REDUCED_MOTION).matches)
+  const [paused, setPaused] = useState(false)
+
+  useEffect(() => {
+    if (window.matchMedia(REDUCED_MOTION).matches) setPaused(true)
+  }, [])
 
   useEffect(() => {
     if (paused || count < 2) return undefined

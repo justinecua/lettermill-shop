@@ -1,10 +1,11 @@
+import { FONTS_PATH } from '../constants/seo'
 import { useSelectedFont } from '../hooks/useSelectedFont'
 import FontModal from './FontModal'
 import FontProductArt from './FontProductArt'
 import ProductCard from './ProductCard'
 
 export default function ProductGrid({ fonts, bundle, className }) {
-  const { selected, select, clear } = useSelectedFont()
+  const { selected, openOnClick, clear } = useSelectedFont()
 
   return (
     <>
@@ -13,7 +14,8 @@ export default function ProductGrid({ fonts, bundle, className }) {
           <ProductCard
             key={font.slug}
             name={font.family}
-            onSelect={() => select(font)}
+            href={`${FONTS_PATH}/${font.slug}`}
+            onOpen={openOnClick(font)}
           >
             <FontProductArt slug={font.slug} />
           </ProductCard>

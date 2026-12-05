@@ -6,6 +6,7 @@ backend/private/
 
 fontlab/proofs/*.png
 dist/
+dist-server/
 .vite/
 
 node_modules/
