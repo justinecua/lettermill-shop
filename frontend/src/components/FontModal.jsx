@@ -1,4 +1,6 @@
+import { TEXT_LINK_CLASS } from '../constants/classNames'
 import { PREVIEW_COLOR } from '../constants/fonts'
+import { FONTS_PATH } from '../constants/seo'
 import { MODAL } from '../constants/shop'
 import { useModalDialog } from '../hooks/useModalDialog'
 import { usePreview } from '../hooks/usePreview'
@@ -46,7 +48,12 @@ export default function FontModal({ font, bundle, onClose }) {
         <p className="text-muted dark:text-snow/60">
           {font.character_count} {MODAL.characters} · {MODAL.formats}
         </p>
-        <BuyButton bundle={bundle} tone="plain" />
+        <div className="flex flex-wrap items-center gap-x-6">
+          <a href={`${FONTS_PATH}/${font.slug}`} className={`inline-flex min-h-11 items-center ${TEXT_LINK_CLASS}`}>
+            {MODAL.page}
+          </a>
+          <BuyButton bundle={bundle} tone="plain" />
+        </div>
       </div>
     </dialog>
   )

@@ -1,3 +1,4 @@
+import { PILL_LINK_CLASS, TEXT_LINK_CLASS } from '../constants/classNames'
 import { LEGAL_CONTACT, LEGAL_PAGES, LEGAL_UPDATED } from '../constants/legal'
 import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { useFonts } from '../hooks/useFonts'
@@ -20,7 +21,7 @@ export default function LegalPage({ pageKey }) {
                 <a
                   href={item.path}
                   aria-current={item.key === page.key ? 'page' : undefined}
-                  className="inline-flex min-h-11 items-center rounded-full border border-ink/15 px-5 text-sm font-semibold hover:border-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink aria-[current=page]:border-ink aria-[current=page]:bg-ink aria-[current=page]:text-snow dark:border-snow/20 dark:hover:border-snow dark:focus-visible:outline-snow dark:aria-[current=page]:border-snow dark:aria-[current=page]:bg-snow dark:aria-[current=page]:text-ink"
+                  className={PILL_LINK_CLASS}
                 >
                   {item.label}
                 </a>
@@ -62,7 +63,7 @@ export default function LegalPage({ pageKey }) {
             Email{' '}
             <a
               href={`mailto:${LEGAL_CONTACT}`}
-              className="font-semibold underline underline-offset-4 hover:text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink dark:hover:text-snow/60 dark:focus-visible:outline-snow"
+              className={TEXT_LINK_CLASS}
             >
               {LEGAL_CONTACT}
             </a>
