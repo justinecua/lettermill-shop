@@ -19,5 +19,6 @@ def write_catalog(fonts):
             for font in fonts
         ],
     }
+    CATALOG.parent.mkdir(parents=True, exist_ok=True)
     CATALOG.write_text(json.dumps(catalog, indent=2) + "\n")
     return CATALOG

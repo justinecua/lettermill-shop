@@ -16,6 +16,7 @@ def write_brand():
         "halo": MARK_HALO,
         "hub": list(MARK_HUB),
     }
+    MARK.parent.mkdir(parents=True, exist_ok=True)
     MARK.write_text(json.dumps(mark, separators=(",", ":")))
     scale = FAVICON_MARK / MARK_SIZE
     offset = (FAVICON_SIZE - FAVICON_MARK) / 2
