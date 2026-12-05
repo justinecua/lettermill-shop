@@ -13,7 +13,7 @@ def build_otf(font, shapes, folder):
         path.draw(pen)
         charstrings[name] = pen.getCharString()
     builder.setupCFF(postscript_name(font), {"FullName": f"{font['family']} Regular"}, charstrings, {})
-    finish_builder(builder, font, metrics)
+    finish_builder(builder, font, metrics, shapes)
     target = folder / f"{postscript_name(font)}.otf"
     builder.save(target)
     return target

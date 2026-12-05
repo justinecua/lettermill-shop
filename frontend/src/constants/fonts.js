@@ -99,6 +99,26 @@ export const FONT_FAMILIES = {
   sterling: 'Sterling Preview',
   shutter: 'Shutter Preview',
   signal: 'Signal Preview',
+  inkwell: 'Inkwell Preview',
+  flourish: 'Flourish Preview',
+  sonnet: 'Sonnet Preview',
+  ribbon: 'Ribbon Preview',
+  vellum: 'Vellum Preview',
+  scribe: 'Scribe Preview',
+  parchment: 'Parchment Preview',
+  cathedral: 'Cathedral Preview',
+  abbey: 'Abbey Preview',
+  avenue: 'Avenue Preview',
+  boulevard: 'Boulevard Preview',
+  granite: 'Granite Preview',
+  pylon: 'Pylon Preview',
+  marble: 'Marble Preview',
+  velvet: 'Velvet Preview',
+  circuit: 'Circuit Preview',
+  mosaic: 'Mosaic Preview',
+  lattice: 'Lattice Preview',
+  echo: 'Echo Preview',
+  ember: 'Ember Preview',
 }
 
 export const FONT_CLASSES = {
@@ -202,10 +222,31 @@ export const FONT_CLASSES = {
   sterling: 'font-sterling',
   shutter: 'font-shutter',
   signal: 'font-signal',
+  inkwell: 'font-inkwell',
+  flourish: 'font-flourish',
+  sonnet: 'font-sonnet',
+  ribbon: 'font-ribbon',
+  vellum: 'font-vellum',
+  scribe: 'font-scribe',
+  parchment: 'font-parchment',
+  cathedral: 'font-cathedral',
+  abbey: 'font-abbey',
+  avenue: 'font-avenue',
+  boulevard: 'font-boulevard',
+  granite: 'font-granite',
+  pylon: 'font-pylon',
+  marble: 'font-marble',
+  velvet: 'font-velvet',
+  circuit: 'font-circuit',
+  mosaic: 'font-mosaic',
+  lattice: 'font-lattice',
+  echo: 'font-echo',
+  ember: 'font-ember',
 }
 
 export const PREVIEW_COLOR = 'text-ink dark:text-snow'
 
 export const FILE_KINDS = ['otf', 'ttf', 'woff2', 'zip']
 
-export const GLYPH_SET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZÑ0123456789.,!?\'"-:;+()/★❄'
+export const GLYPH_SET =
+  'ABCDEFGHIJKLMNÑOPQRSTUVWXYZabcdefghijklmnñopqrstuvwxyzÁÉÍÓÚÄÖÜáéíóúäöü0123456789.,:;…!?¡¿\'"-—_()[]{}/\\|@#$%&*+=<>~^`×°•€£★❄'

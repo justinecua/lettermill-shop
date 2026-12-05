@@ -4,15 +4,15 @@ export const FONTS_PATH = '/fonts'
 
 export const BUNDLE_OFFER = {
   name: 'Lettermill Font Bundle',
-  price: '20.00',
-  label: '$20',
+  price: '120.00',
+  label: '$120',
   currency: 'USD',
 }
 
 export const HOME_META = {
-  title: 'Lettermill – 100 Original Display Fonts for Logos & Branding',
+  title: 'Lettermill – 120 Original Fonts for Logos & Branding',
   description:
-    'Original display fonts for logos, branding and posters: sans, serif, retro, pixel, outline, hand-drawn and more. Get all 100 in OTF, TTF and WOFF2 for $20.',
+    'Original fonts for logos, branding and posters: sans, serif, calligraphy, retro, pixel, outline, hand-drawn and more, with full upper and lowercase. Get all 120 in OTF, TTF and WOFF2 for $120.',
 }
 
 export const NOT_FOUND_TITLE = 'Page not found'
